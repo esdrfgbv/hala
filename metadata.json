@@ -1,0 +1,6 @@
+{
+  "name": "HALA Assistant",
+  "description": "An Agricultural Intelligence System empowering Indian farmers with weather-based irrigation forecasting, satellite-based soil moisture heatmaps, real-time crop pathology diagnostics (Late Blight), interactive local mandi price trend charts, and conversational AI expert consulting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
